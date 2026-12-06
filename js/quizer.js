@@ -1180,6 +1180,11 @@ let en_2000_m = [
 			pack : EN_2000_M_PACK_4,
 			group : 'Alessandro Safina',
 			song : "Luna (2000)"
+		},
+		{
+			pack : EN_2000_M_PACK_1,
+			group : 'John Legend',
+			song : 'Ordinary People (2005)'
 		}
 ];
 
